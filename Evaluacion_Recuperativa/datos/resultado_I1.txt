@@ -1,0 +1,4 @@
+rango	cantidad_observaciones	orden
+baja	127	2
+media	16	3
+alta	23	4

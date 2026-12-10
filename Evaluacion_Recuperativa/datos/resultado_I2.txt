@@ -1,0 +1,4 @@
+rango	velocidad_promedio_kt	orden
+baja	166.73	2
+media	346.55	3
+alta	404.45	4
