@@ -1,0 +1,31 @@
+Consulta 1/30 | now=1796929982000 | aeronaves=4 | acumulado=4
+Consulta 2/30 | now=1796929992500 | aeronaves=4 | acumulado=8
+Consulta 3/30 | now=1796930003000 | aeronaves=4 | acumulado=12
+Consulta 4/30 | now=1796930016502 | aeronaves=6 | acumulado=18
+Consulta 5/30 | now=1796930027501 | aeronaves=7 | acumulado=25
+Consulta 6/30 | now=1796930037503 | aeronaves=7 | acumulado=32
+Consulta 7/30 | now=1796930057000 | aeronaves=6 | acumulado=38
+Consulta 8/30 | now=1796930067002 | aeronaves=6 | acumulado=44
+Consulta 9/30 | now=1796930077500 | aeronaves=6 | acumulado=50
+Consulta 10/30 | now=1796930088001 | aeronaves=4 | acumulado=54
+Consulta 11/30 | now=1796930098005 | aeronaves=4 | acumulado=58
+Consulta 12/30 | now=1796930111003 | aeronaves=5 | acumulado=63
+Consulta 13/30 | now=1796930128500 | aeronaves=6 | acumulado=69
+Consulta 14/30 | now=1796930138010 | aeronaves=6 | acumulado=75
+Consulta 15/30 | now=1796930148501 | aeronaves=6 | acumulado=81
+Consulta 16/30 | now=1796930159501 | aeronaves=7 | acumulado=88
+Consulta 17/30 | now=1796930170001 | aeronaves=6 | acumulado=94
+Consulta 18/30 | now=1796930180501 | aeronaves=5 | acumulado=99
+Consulta 19/30 | now=1796930197501 | aeronaves=5 | acumulado=104
+Consulta 20/30 | now=1796930208002 | aeronaves=5 | acumulado=109
+Consulta 21/30 | now=1796930218502 | aeronaves=6 | acumulado=115
+Consulta 22/30 | now=1796930228502 | aeronaves=6 | acumulado=121
+Consulta 23/30 | now=1796930239002 | aeronaves=7 | acumulado=128
+Consulta 24/30 | now=1796930254500 | aeronaves=7 | acumulado=135
+Consulta 25/30 | now=1796930264065 | aeronaves=6 | acumulado=141
+Consulta 26/30 | now=1796930275018 | aeronaves=6 | acumulado=147
+Consulta 27/30 | now=1796930290001 | aeronaves=6 | acumulado=153
+Consulta 28 falló: HTTPSConnectionPool(host='api.adsb.lol', port=443): Read timed out. (read timeout=15)
+Consulta 29/30 | now=1796930325500 | aeronaves=6 | acumulado=159
+Consulta 30/30 | now=1796930336000 | aeronaves=7 | acumulado=166
+Total observaciones: 166
